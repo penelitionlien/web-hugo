@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Komik on basmanga</title>
+    <link>http://localhost:1313/categories/komik/</link>
+    <description>Recent content in Komik on basmanga</description>
+    <generator>Hugo</generator>
+    <language>id-ID</language>
+    <lastBuildDate>Mon, 01 Jan 2024 10:00:00 +0700</lastBuildDate>
+    <atom:link href="http://localhost:1313/categories/komik/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Chapter 1: Dawn of the Adventure</title>
+      <link>http://localhost:1313/chapter-1/</link>
+      <pubDate>Mon, 01 Jan 2024 10:00:00 +0700</pubDate>
+      <guid>http://localhost:1313/chapter-1/</guid>
+      <description>&lt;h1 id=&#34;chapter-1&#34;&gt;Chapter 1&lt;/h1&gt;&#xA;&lt;p&gt;&lt;img src=&#34;http://localhost:1313/images/komik/one-piece/ch1.jpg&#34; alt=&#34;Halaman 1&#34;&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;img src=&#34;http://localhost:1313/images/komik/one-piece/ch2.jpg&#34; alt=&#34;Halaman 2&#34;&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;em&gt;TO BE CONTINUED&amp;hellip;&lt;/em&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>One Piece</title>
+      <link>http://localhost:1313/komik/one-piece/</link>
+      <pubDate>Mon, 01 Jan 2024 10:00:00 +0700</pubDate>
+      <guid>http://localhost:1313/komik/one-piece/</guid>
+      <description>&lt;h1 id=&#34;one-piece&#34;&gt;One Piece&lt;/h1&gt;&#xA;&lt;p&gt;Komik populer karya Eiichiro Oda tentang bajak laut.&lt;/p&gt;&#xA;&lt;h2 id=&#34;daftar-chapter&#34;&gt;Daftar Chapter&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;http://localhost:1313/komik/one-piece/chapter-1/&#34;&gt;Chapter 1&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;http://localhost:1313/komik/one-piece/chapter-2/&#34;&gt;Chapter 2&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;http://localhost:1313/komik/one-piece/chapter-3/&#34;&gt;Chapter 3&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+    </item>
+  </channel>
+</rss>

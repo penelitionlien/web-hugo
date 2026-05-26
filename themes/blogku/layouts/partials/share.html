@@ -1,0 +1,22 @@
+<div class="socialts">
+  <a href="https://www.facebook.com/sharer/sharer.php?u={{ .Site.BaseURL }}{{ .RelPermalink }}" target="_blank" class="fb">
+    <i class="fab fa-facebook-f"></i>
+    <span>Facebook</span>
+  </a>
+
+<a href="https://twitter.com/intent/tweet?text={{ .Params.twitter_text }}%20{{ .Site.BaseURL }}{{ .RelPermalink }}%20via%20&#64;{{ .Site.Params.twitter_username }}{{ with .Params.tags }}&hashtags={{ delimit . "," }}{{ end }}" target="_blank" class="twt">
+  <i class="fab fa-twitter"></i>
+  <span>Twitter</span>
+</a>
+
+
+  <a href="whatsapp://send?text={{ .Title }} ~ {{ .Site.BaseURL }}{{ .RelPermalink }}" target="_blank" class="wa">
+    <i class="fab fa-whatsapp"></i>
+    <span>WhatsApp</span>
+  </a>
+
+  <a href="https://www.pinterest.com/pin/create/button/?url={{ .Site.BaseURL }}{{ .RelPermalink }}" target="_blank" class="pntrs">
+    <i class="fab fa-pinterest-p"></i>
+    <span>Pinterest</span>
+  </a>
+</div>

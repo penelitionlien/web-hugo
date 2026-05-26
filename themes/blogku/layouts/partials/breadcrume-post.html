@@ -1,0 +1,18 @@
+<div class="ts-breadcrumb bixbox">
+  <ol itemscope itemtype="http://schema.org/BreadcrumbList">
+    <li itemprop="itemListElement" itemscope itemtype="http://schema.org/ListItem">
+      <a itemprop="item" href="{{ .Site.BaseURL }}"><span itemprop="name">basmanga</span></a>
+      <meta itemprop="position" content="1">
+    </li>
+    ›
+    <li itemprop="itemListElement" itemscope itemtype="http://schema.org/ListItem">
+      <a itemprop="item" href="{{ .Site.BaseURL }}komik/{{ .Params.category }}"><span itemprop="name">{{ .Params.subtitle }}</span></a>
+      <meta itemprop="position" content="2">
+    </li>
+    ›
+    <li itemprop="itemListElement" itemscope itemtype="http://schema.org/ListItem">
+      <a itemprop="item" href="{{ .RelPermalink }}"><span itemprop="name">{{ .Title }}</span></a>
+      <meta itemprop="position" content="3">
+    </li>
+  </ol>
+</div>

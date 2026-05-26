@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Tutorial on basmanga</title>
+    <link>http://localhost:1313/categories/tutorial/</link>
+    <description>Recent content in Tutorial on basmanga</description>
+    <generator>Hugo</generator>
+    <language>id-ID</language>
+    <lastBuildDate>Mon, 01 Jan 2024 10:00:00 +0700</lastBuildDate>
+    <atom:link href="http://localhost:1313/categories/tutorial/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Artikel Pertama Saya</title>
+      <link>http://localhost:1313/posts/artikel-pertama/</link>
+      <pubDate>Mon, 01 Jan 2024 10:00:00 +0700</pubDate>
+      <guid>http://localhost:1313/posts/artikel-pertama/</guid>
+      <description>&lt;h1 id=&#34;hello-world&#34;&gt;Hello World&lt;/h1&gt;&#xA;&lt;p&gt;Ini adalah artikel pertama saya di website &lt;strong&gt;blog&lt;/strong&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Hugo adalah static site generator yang sangat cepat dan powerful.&lt;/p&gt;&#xA;&lt;h2 id=&#34;mengapa-hugo&#34;&gt;Mengapa Hugo?&lt;/h2&gt;&#xA;&lt;ol&gt;&#xA;&lt;li&gt;Cepat dalam generate website&lt;/li&gt;&#xA;&lt;li&gt;Mudah dikustomisasi&lt;/li&gt;&#xA;&lt;li&gt;Banyak theme gratis&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;&lt;p&gt;Semoga bermanfaat!&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

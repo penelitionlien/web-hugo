@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>One-Piece on basmanga</title>
+    <link>http://localhost:1313/tags/one-piece/</link>
+    <description>Recent content in One-Piece on basmanga</description>
+    <generator>Hugo</generator>
+    <language>id-ID</language>
+    <lastBuildDate>Mon, 01 Jan 2024 10:00:00 +0700</lastBuildDate>
+    <atom:link href="http://localhost:1313/tags/one-piece/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Chapter 1: Dawn of the Adventure</title>
+      <link>http://localhost:1313/chapter-1/</link>
+      <pubDate>Mon, 01 Jan 2024 10:00:00 +0700</pubDate>
+      <guid>http://localhost:1313/chapter-1/</guid>
+      <description>&lt;h1 id=&#34;chapter-1&#34;&gt;Chapter 1&lt;/h1&gt;&#xA;&lt;p&gt;&lt;img src=&#34;http://localhost:1313/images/komik/one-piece/ch1.jpg&#34; alt=&#34;Halaman 1&#34;&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;img src=&#34;http://localhost:1313/images/komik/one-piece/ch2.jpg&#34; alt=&#34;Halaman 2&#34;&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;em&gt;TO BE CONTINUED&amp;hellip;&lt;/em&gt;&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

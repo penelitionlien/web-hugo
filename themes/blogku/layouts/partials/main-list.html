@@ -1,0 +1,13 @@
+<div class="container page-layout">
+    <h1 class="page-title">{{ .Title }}</h1>
+    
+    <ul class="post-list">
+        {{ range .Pages }}
+        <li style="margin-bottom: 25px; padding-bottom: 15px; border-bottom: 1px solid #eee;">
+            <h2><a href="{{ .Permalink }}">{{ .Title }}</a></h2>
+            <p>{{ .Summary }}</p>
+            <small style="color: #777;">{{ .Date.Format "02 Jan 2006" }}</small>
+        </li>
+        {{ end }}
+    </ul>
+</div>

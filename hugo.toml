@@ -1,0 +1,19 @@
+baseURL = "https://komik.pages.dev"
+languageCode = "id-ID"
+title = "basmanga"
+theme = "blogku"
+
+[params]
+  description = "Situs baca manga bahasa indonesia online"
+  logo = "/assets/images/logo.png"
+  email = "alwyahmad23@gmail.com"
+  author = "postkomik"
+  facebook = "post.komik.54"
+  twitter = "Basmanga1"
+  instagram = "postkomik.54"
+
+[pagination]
+  paginate = 12
+
+buildDrafts = false
+buildFuture = false

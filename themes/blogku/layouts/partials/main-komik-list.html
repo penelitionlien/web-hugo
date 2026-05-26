@@ -1,0 +1,19 @@
+<div class="container page-layout">
+    <h1 class="page-title">{{ .Title }}</h1>
+    
+    <p>Daftar komik yang tersedia:</p>
+    
+    <div class="komik-grid" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 20px; margin-top: 20px;">
+        {{ range .Pages }}
+        <div class="komik-card" style="border: 1px solid #ddd; padding: 15px; border-radius: 8px; text-align: center;">
+            <a href="{{ .Permalink }}" style="text-decoration: none; color: inherit;">
+                <div style="background: #ddd; height: 200px; margin-bottom: 10px; display: flex; align-items: center; justify-content: center;">
+                    📖
+                </div>
+                <h3 style="font-size: 1.1rem;">{{ .Title }}</h3>
+                <small style="color: #777;">{{ .Summary }}</small>
+            </a>
+        </div>
+        {{ end }}
+    </div>
+</div>

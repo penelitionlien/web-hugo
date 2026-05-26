@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>.Action on basmanga</title>
+    <link>http://localhost:1313/tags/.action/</link>
+    <description>Recent content in .Action on basmanga</description>
+    <generator>Hugo</generator>
+    <language>id-ID</language>
+    <lastBuildDate>Mon, 01 Jan 2024 10:00:00 +0700</lastBuildDate>
+    <atom:link href="http://localhost:1313/tags/.action/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>One Piece</title>
+      <link>http://localhost:1313/komik/one-piece/</link>
+      <pubDate>Mon, 01 Jan 2024 10:00:00 +0700</pubDate>
+      <guid>http://localhost:1313/komik/one-piece/</guid>
+      <description>&lt;h1 id=&#34;one-piece&#34;&gt;One Piece&lt;/h1&gt;&#xA;&lt;p&gt;Komik populer karya Eiichiro Oda tentang bajak laut.&lt;/p&gt;&#xA;&lt;h2 id=&#34;daftar-chapter&#34;&gt;Daftar Chapter&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;http://localhost:1313/komik/one-piece/chapter-1/&#34;&gt;Chapter 1&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;http://localhost:1313/komik/one-piece/chapter-2/&#34;&gt;Chapter 2&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;http://localhost:1313/komik/one-piece/chapter-3/&#34;&gt;Chapter 3&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+    </item>
+  </channel>
+</rss>

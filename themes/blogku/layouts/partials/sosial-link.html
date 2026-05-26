@@ -1,0 +1,69 @@
+<h2 style="text-align: center; font-size: 18px;">Follow Sosial Media</h2>
+<div class="social-links">
+
+  {{ with .Site.Params.facebook_username }}
+  <a href="https://www.facebook.com/{{ . }}" 
+     target="_blank" rel="noopener" 
+     class="social-link facebook" 
+     title="Facebook">
+    <svg class="social-icon">
+      <use xlink:href="#icon-facebook"></use>
+    </svg>
+    <span></span>
+  </a>
+  {{ end }}
+
+  {{ with .Site.Params.twitter_username }}
+  <a href="https://twitter.com/{{ . }}" 
+     target="_blank" rel="noopener" 
+     class="social-link twitter" 
+     title="Twitter">
+    <svg class="social-icon">
+      <use xlink:href="#icon-twitter"></use>
+    </svg>
+    <span></span>
+  </a>
+  {{ end }}
+
+  {{ with .Site.Params.instagram_username }}
+  <a href="https://www.instagram.com/{{ . }}" 
+     target="_blank" rel="noopener" 
+     class="social-link instagram" 
+     title="Instagram">
+    <svg class="social-icon">
+      <use xlink:href="#icon-instagram"></use>
+    </svg>
+    <span></span>
+  </a>
+  {{ end }}
+
+  {{ with .Site.Params.linkedin_username }}
+  <a href="https://www.linkedin.com/in/{{ . }}" 
+     target="_blank" rel="noopener" 
+     class="social-link linkedin" 
+     title="LinkedIn">
+    <svg class="social-icon">
+      <use xlink:href="#icon-linkedin"></use>
+    </svg>
+    <span></span>
+  </a>
+  {{ end }}
+</div>
+
+
+<div class="social-container">
+  <h2>Join Komunitas Kami</h2>
+  <div class="social-icons">
+    <a href="https://chat.whatsapp.com/Bq90D0tV1zq4tGYXa34UMu?mode=gi_t" 
+       class="icon whatsapp-group" 
+       title="WhatsApp Group" 
+       target="_blank"></a>
+
+    <a href="https://whatsapp.com/channel/0029Vb7qgFJBFLgcx8xLcC2f" 
+       class="icon whatsapp-channel" 
+       title="WhatsApp Channel" 
+       target="_blank"></a>
+
+    <a href="{{ .Site.BaseURL }}chatting/" class="icon chat-room" title="Chat Room"></a>
+  </div>
+</div>

@@ -1,0 +1,38 @@
+<div class="container page-layout">
+    
+    <!-- Judul Komik / Chapter -->
+    <h1 class="page-title">{{ .Title }}</h1>
+    
+    <!-- Info Komik -->
+    <div style="background: #f4f4f4; padding: 15px; margin-bottom: 20px; border-radius: 5px;">
+        <p><strong>Author:</strong> {{ .Params.author }}</p>
+        <p><strong>Kategori:</strong> {{ .Params.categories }}</p>
+    </div>
+
+    <!-- Daftar Chapter (Kalau ada) -->
+    {{ if .Params.chapters }}
+    <div style="margin-bottom: 30px;">
+        <h3>Daftar Chapter:</h3>
+        <ul style="list-style: none; padding: 0;">
+            {{ range .Params.chapters }}
+            <li style="padding: 10px; border-bottom: 1px solid #ddd;">
+                <a href="{{ .url }}">{{ .title }}</a>
+            </li>
+            {{ end }}
+        </ul>
+    </div>
+    {{ end }}
+
+    <!-- Konten Komik (Gambar) -->
+    <div class="komik-content" style="text-align: center;">
+        {{ .Content }}
+    </div>
+
+    <!-- Navigasi Bawah -->
+    <div style="display: flex; justify-content: space-between; margin-top: 30px; padding-top: 20px; border-top: 2px solid #333;">
+        <a href="#" style="background: #333; color: #fff; padding: 10px 20px; border-radius: 5px;">&laquo; Prev</a>
+        <a href="/komik/" style="background: #333; color: #fff; padding: 10px 20px; border-radius: 5px;">Daftar Komik</a>
+        <a href="#" style="background: #333; color: #fff; padding: 10px 20px; border-radius: 5px;">Next &raquo;</a>
+    </div>
+
+</div>

@@ -1,0 +1,105 @@
+<div class="wrapper">
+    
+    <!-- Search Bar -->
+    <div class="hotslid">
+        <div class="gcse-search"></div>
+    </div>
+    <br>
+    
+    <!-- Komik Popular (Label: Series, max 7) -->
+    <div class="hotslid">
+        <div class="bixbox hothome full">
+            <div class="releases">
+                <h2>Komik Popular Hari Ini...</h2>
+            </div>
+            <div class="listupd">
+                {{ range first 7 (where .Site.RegularPages "Type" "posts") }}
+                <div class="bs">
+                    <div class="bsx">
+                        <a href="{{ .Permalink }}" title="{{ .Title }}">
+                            <div class="limit">
+                                <div class="ply"></div>
+                                <span class="type Manga"></span> 
+                                <span class="hotx"><i class="fab fa-hotjar"></i></span> 
+                                {{ with .Params.image }}<img src="{{ . }}" class="ts-post-image wp-post-image attachment-medium size-medium" loading="lazy">{{ end }}
+                            </div>
+                            <div class="bigor">
+                                <div class="tt">
+                                    <a href="/komik/{{ .Params.category }}/" title="{{ .Params.subtitle }}">{{ .Params.subtitle }}</a>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+                {{ end }}
+            </div>
+        </div>
+    </div>
+
+    <!-- Latest Updates (Tanpa Paginator dulu) -->
+    <div class="postbody">
+        <div class="bixbox">
+            <div class="releases">
+                <h2>UPDATE KOMIK LAINYA...</h2>
+                <a class="vl" href="{{ .Site.BaseURL }}">View All</a>
+            </div>
+            <div class="listupd">
+                {{ range (where .Site.RegularPages "Type" "posts") }}
+                <div class="bs styletere">
+                    <div class="bsx">
+                        <a href="/komik/{{ .Params.category }}" title="{{ .Params.subtitle }}">
+                            <div class="limit">
+                                {{ if .Params.image }}
+                                <div class="ply"></div>
+                                <span class="type Manhwa"></span> 
+                                <span class="colored"><i class="fas fa-palette"></i> Read Now ! </span> 
+                                <img src="{{ .Params.image }}" class="ts-post-image wp-post-image attachment-medium size-medium" loading="lazy">
+                                {{ end }}
+                            </div>
+                        </a>
+                        <div class="bigor">
+                            <div class="tt">
+                                <a href="/komik/{{ .Params.category }}" title="{{ .Params.subtitle }}">{{ .Params.subtitle }}</a>
+                            </div>
+                            <div class="adds">
+                                <a href="{{ .Permalink }}" title="{{ .Params.subtitle }} {{ .Title }}">
+                                    <div class="epxs">{{ .Title }}</div>
+                                </a>
+                                <div class="epxdate">{{ .Date.Format "Jan 02, 2006" }}</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                {{ end }}
+            </div>
+        </div>
+        
+        <!-- Genre List -->
+        <div class="bixbox bxcl epcheck">
+            <div class="releases">
+                <h2>List Genre</h2>
+            </div>
+            <div class="eplister" id="chapterlist">
+                <ul>
+                    {{ range where .Site.Pages "Type" "page" }}
+                    {{ if in (.Params.category | default "") "genre" }}
+                    <li data-num="1.1">
+                        <div class="chbox">
+                            <div class="eph-num">
+                                <a href="{{ .Permalink }}">
+                                    <span class="chapternum">{{ .Title }}</span>
+                                </a>
+                            </div>
+                        </div>
+                    </li>
+                    {{ end }}
+                    {{ end }}
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- Sidebar -->
+    {{ partial "sidebar.html" . }}
+
+</div>

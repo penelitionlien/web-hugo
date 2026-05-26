@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>basmanga</title>
+    <link>http://localhost:1313/</link>
+    <description>Recent content on basmanga</description>
+    <generator>Hugo</generator>
+    <language>id-ID</language>
+    <lastBuildDate>Mon, 01 Jan 2024 10:00:00 +0700</lastBuildDate>
+    <atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Artikel Pertama Saya</title>
+      <link>http://localhost:1313/posts/artikel-pertama/</link>
+      <pubDate>Mon, 01 Jan 2024 10:00:00 +0700</pubDate>
+      <guid>http://localhost:1313/posts/artikel-pertama/</guid>
+      <description>&lt;h1 id=&#34;hello-world&#34;&gt;Hello World&lt;/h1&gt;&#xA;&lt;p&gt;Ini adalah artikel pertama saya di website &lt;strong&gt;blog&lt;/strong&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Hugo adalah static site generator yang sangat cepat dan powerful.&lt;/p&gt;&#xA;&lt;h2 id=&#34;mengapa-hugo&#34;&gt;Mengapa Hugo?&lt;/h2&gt;&#xA;&lt;ol&gt;&#xA;&lt;li&gt;Cepat dalam generate website&lt;/li&gt;&#xA;&lt;li&gt;Mudah dikustomisasi&lt;/li&gt;&#xA;&lt;li&gt;Banyak theme gratis&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;&lt;p&gt;Semoga bermanfaat!&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Chapter 1: Dawn of the Adventure</title>
+      <link>http://localhost:1313/chapter-1/</link>
+      <pubDate>Mon, 01 Jan 2024 10:00:00 +0700</pubDate>
+      <guid>http://localhost:1313/chapter-1/</guid>
+      <description>&lt;h1 id=&#34;chapter-1&#34;&gt;Chapter 1&lt;/h1&gt;&#xA;&lt;p&gt;&lt;img src=&#34;http://localhost:1313/images/komik/one-piece/ch1.jpg&#34; alt=&#34;Halaman 1&#34;&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;img src=&#34;http://localhost:1313/images/komik/one-piece/ch2.jpg&#34; alt=&#34;Halaman 2&#34;&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;em&gt;TO BE CONTINUED&amp;hellip;&lt;/em&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>One Piece</title>
+      <link>http://localhost:1313/komik/one-piece/</link>
+      <pubDate>Mon, 01 Jan 2024 10:00:00 +0700</pubDate>
+      <guid>http://localhost:1313/komik/one-piece/</guid>
+      <description>&lt;h1 id=&#34;one-piece&#34;&gt;One Piece&lt;/h1&gt;&#xA;&lt;p&gt;Komik populer karya Eiichiro Oda tentang bajak laut.&lt;/p&gt;&#xA;&lt;h2 id=&#34;daftar-chapter&#34;&gt;Daftar Chapter&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;http://localhost:1313/komik/one-piece/chapter-1/&#34;&gt;Chapter 1&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;http://localhost:1313/komik/one-piece/chapter-2/&#34;&gt;Chapter 2&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;http://localhost:1313/komik/one-piece/chapter-3/&#34;&gt;Chapter 3&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Tentang Saya</title>
+      <link>http://localhost:1313/tentang/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/tentang/</guid>
+      <description>&lt;h1 id=&#34;tentang-saya&#34;&gt;Tentang Saya&lt;/h1&gt;&#xA;&lt;p&gt;Halo! Saya adalah pemilik website ini.&lt;/p&gt;&#xA;&lt;p&gt;Saya sedang belajar membuat website dengan Hugo. Dengan menggunakan Hugo, saya bisa membuat blog pribadi dengan mudah dan cepat.&lt;/p&gt;&#xA;&lt;p&gt;Terima kasih sudah mengunjunga website ini!&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

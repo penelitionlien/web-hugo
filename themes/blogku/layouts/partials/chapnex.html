@@ -1,0 +1,11 @@
+<span class="npv r">
+  <div class="nextprev">
+    {{ with .PrevInSection }}
+      <a class="ch-prev-btn" href="{{ .RelPermalink }}" rel="prev">&laquo; next</a>
+    {{ end }}
+
+    {{ with .NextInSection }}
+      <a class="ch-next-btn" href="{{ .RelPermalink }}" rel="next">prev &raquo;</a>
+    {{ end }}
+  </div>
+</span>

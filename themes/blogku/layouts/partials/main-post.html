@@ -1,0 +1,79 @@
+<div id="content" class="readercontent">
+  <div class="wrapper">
+    <div class="gcse-search"></div>   
+  </div><br />
+  <div class="wrapper">
+    <div class="chapterbody">
+      <div class="postarea">
+        <article id="post" class="post-hentry" itemscope itemtype="http://schema.org/CreativeWork">
+          <div class="headpost">
+            <h1 class="entry-title" itemprop="name">{{ .Params.subtitle }} {{ .Title }} Bahasa Indonesia</h1>
+            <div class="allc">
+              Semua chapter ada di 
+              <a href="{{ .Site.BaseURL }}komik/{{ .Params.category }}">{{ .Params.subtitle }}</a>
+            </div>
+          </div>
+
+          {{ partial "share.html" . }}
+          {{ partial "breadcrume-post.html" . }}
+
+          <div class="entry-content entry-content-single maincontent" itemprop="description">
+            <div class="chdesc">
+              <p>
+                Baca manga <b>{{ .Params.subtitle }} {{ .Title }}</b> bahasa Indonesia terbaru di <b>Basmanga</b>.
+                Manga <b>{{ .Params.subtitle }}</b> bahasa Indonesia selalu update di <b>Basmanga</b>.
+              </p>
+            </div>
+
+            {{ partial "trakteer.html" . }}
+
+            <div class="chnav ctop nomirror">
+              <span class="selector slc l">
+                <div class="nvx">
+                  <select name="chapter" id="chapter" onchange="this.options[this.selectedIndex].value && window.open(this.options[this.selectedIndex].value,'_self')">
+                    <option value="" disabled>Pilih Chapter</option>
+                    {{ range where .Site.RegularPages "Params.category" .Params.category }}
+                      <option value="{{ .RelPermalink }}">{{ .Title }}</option>
+                    {{ end }}
+                  </select>
+                </div>
+              </span>
+              <span class="navlef">
+                {{ partial "chapnex.html" . }}
+                <span class="dlx r"><b>View</b>: <span id="busuanzi_value_page_firebase"></span></span>
+              </span>
+            </div>
+
+            <div id="readerarea">
+              {{ partial "komikweb.html" . }}
+              {{ .Content }}
+              {{ partial "komikblog.html" . }}
+            </div>
+          </div>
+
+          <div class="chaptertags">
+            {{ partial "trakteer.html" . }}
+            <p>
+              Tags: baca manga {{ .Params.subtitle }} {{ .Title }} bahasa Indonesia
+              <time class="entry-date" datetime="{{ .Date }}" itemprop="datePublished">{{ .Date.Format "January 2, 2006" }}</time>
+              {{ with .Params.author }}
+                <span itemprop="author"><a href="/author/{{ . }}">{{ . }}</a></span>
+              {{ end }}
+            </p>
+          </div>
+        </article>
+
+        <div id="comments" class="bixbox comments-area">
+          <div class="releases"><h2><span>Comment</span></h2></div>
+          <div class="cmt commentx">
+            {{ partial "komentar.html" . }}
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+{{ partial "view-counter.html" . }}
+

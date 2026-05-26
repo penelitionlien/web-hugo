@@ -1,0 +1,35 @@
+<script type="module">
+  import { initializeApp } from "https://www.gstatic.com/firebasejs/9.6.10/firebase-app.js";
+  import { getDatabase, ref, get } from "https://www.gstatic.com/firebasejs/9.6.10/firebase-database.js";
+
+  const firebaseConfig = {
+    apiKey: "AIzaSyDm80j1qKGXg9tS4axmFB_FYjypPHCKpl0",
+    authDomain: "view-counter-jekyll.firebaseapp.com",
+    databaseURL: "https://view-counter-jekyll-default-rtdb.asia-southeast1.firebasedatabase.app",
+    projectId: "view-counter-jekyll",
+    storageBucket: "view-counter-jekyll.firebasestorage.app",
+    messagingSenderId: "227037880717",
+    appId: "1:227037880717:web:561428c4f9cb6c3e86ddc4",
+    measurementId: "G-WP4L490Y5K"
+  };
+
+  const app = initializeApp(firebaseConfig);
+  const db = getDatabase(app);
+
+  document.addEventListener("DOMContentLoaded", () => {
+    const counters = document.querySelectorAll("[id^='busuanzi_value_page_firebase_']");
+
+    counters.forEach(counter => {
+      const pageKey = counter.id.replace("busuanzi_value_page_firebase_", "");
+      const counterRef = ref(db, "views/" + pageKey);
+
+      get(counterRef).then(snapshot => {
+        let count = snapshot.exists() ? snapshot.val() : 0;
+        counter.innerText = count;
+      }).catch(err => console.error("Firebase error:", err));
+    });
+  });
+  
+  console.log("Looking for key:", pageKey);
+
+</script>

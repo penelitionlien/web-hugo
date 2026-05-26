@@ -1,0 +1,56 @@
+<div id="sidebar">
+    
+    <!-- Logo -->
+    <div class="widget_text section">
+        <div class="textwidget custom-html-widget">
+            <a href="{{ .Site.BaseURL }}" target="_blank" rel="noopener">
+                <img src="{{ .Site.BaseURL }}assets/images/logo.png" alt="Fans Page">
+            </a>
+        </div>
+    </div>
+    
+    <!-- Social Links -->
+    <div class="widget_text section">
+        <div class="textwidget custom-html-widget">
+            {{ partial "sosial-link.html" . }}
+        </div>
+    </div>
+    
+    <!-- Trakteer -->
+    <div class="widget_text section">
+        <div class="textwidget custom-html-widget">
+            {{ partial "trakteer1.html" . }}
+        </div>
+    </div>
+    
+    <!-- Koleksi Manga Komik Terbaru (Type: Manhwa, max 5) -->
+    <div class="section">
+        <div class="releases">
+            <h3>Koleksi Manga Komik Terbaru</h3>
+        </div>
+        <span style="visibility: unset;" class="ts-ajax-cache">
+            <div class="serieslist">
+                <ul>
+                    {{ range first 5 (where .Site.RegularPages "Type" "posts") }}
+                    <li>
+                        <div class="imgseries">
+                            <a class="series" href="{{ .Permalink }}" rel="139958">
+                                {{ with .Params.image }}<img src="{{ . }}" class="ts-post-image wp-post-image attachment-medium size-medium" loading="lazy">{{ end }}
+                            </a>
+                        </div>
+                        <div class="leftseries">
+                            <h2>
+                                <a class="series" href="{{ .Permalink }}">{{ .Title }}</a>
+                            </h2>
+                            <span>
+                                <b>Genres</b>: {{ .Params.genre }}
+                            </span>
+                        </div>
+                    </li>
+                    {{ end }}
+                </ul>
+            </div>
+        </span>
+    </div>
+    
+</div>

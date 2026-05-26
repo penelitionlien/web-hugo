@@ -1,0 +1,5 @@
+name = "blogku"
+license = "MIT"
+licensor = "Nama Kamu"
+description = "Tema custom dengan layout post dan page"
+min_version = "0.110.0"

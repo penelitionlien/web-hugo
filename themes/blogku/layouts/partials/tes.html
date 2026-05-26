@@ -1,0 +1,31 @@
+<!-- Firebase scripts -->
+<script src="{{ "js/firebase-app.js" | relURL }}"></script>
+<script src="{{ "js/firebase-auth.js" | relURL }}"></script>
+<script src="{{ "js/firebase-firestore.js" | relURL }}"></script>
+
+<!-- Set POST_ID -->
+<script>
+  window.POST_ID = "{{ .RelPermalink }}";
+</script>
+
+<!-- Comments handler -->
+<script src="{{ "js/comments.js" | relURL }}"></script>
+
+<!-- Form komentar -->
+<div id="komentar-box">
+
+  <!-- Auth -->
+  <div class="auth-box">
+    <button class="btn login" onclick="loginGoogle()">Login Google</button>
+    <button class="btn logout" onclick="logout()">Logout</button>
+    <span id="userInfo">Belum login</span>
+  </div>
+
+  <!-- Input -->
+  <textarea id="commentInput" placeholder="Tulis komentar..."></textarea>
+  <button class="btn kirim" onclick="kirimKomentar()">Kirim</button>
+
+  <!-- List -->
+  <div id="listKomentar"></div>
+
+</div>
